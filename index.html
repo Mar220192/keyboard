@@ -426,7 +426,7 @@ async function connect() {
   try {
     if (!device) {
       device = await navigator.bluetooth.requestDevice({
-        filters: [{ namePrefix: "PhoneKB" }],
+        filters: [{ namePrefix: "JBL TUNE770NC" }],
         optionalServices: [SERVICE],
       });
       device.addEventListener("gattserverdisconnected", onDisconnected);
