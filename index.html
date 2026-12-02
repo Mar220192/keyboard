@@ -2052,7 +2052,7 @@ async function writeWithClaude() {
     claudeTasks.forEach((t) => content.push(img(t.b64)));
     const stream = client.beta.messages.stream({
       model: CLAUDE_MODEL,
-      max_tokens: 32000,
+      max_tokens: 128000,
       betas: ["server-side-fallback-2026-07-01"],
       fallbacks: "default",   // if Opus declines, the API retries on a fallback model
       output_config: { effort: $("cEffort").value || "high" },
